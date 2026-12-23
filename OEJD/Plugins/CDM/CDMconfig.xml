@@ -6,7 +6,7 @@
 	<realMode mode="false" />
 	<bmi mode="false" />
 	<pilotTobt mode="true" />
-	<autoAtot mode="true" />
+	<autoAtot mode="false" />
 	<invalidateAtTsat mode="true" />
 	<invalidateAtTobt mode="true" />
 	<readySetTsac mode="true" />
@@ -20,7 +20,7 @@
 	<eventModeMin time="5" />
 	<RefreshTime seconds="10" />
 	<Debug mode="false" />
-	<FlowRestrictions url="https://ecfmp.vatsim.net/api/v1/plugin" />
+	<customRestricted url="https://ecfmp.vatsim.net/api/v1/plugin" />
 	<vdgsFileType type="3"/>
 	<ftpHost host="" />
 	<ftpUser user="" />
@@ -33,6 +33,14 @@
 	<eventPriority mode="false" />
 	<autoSetTobtFromEvSlot mode="false" />
 	<remarksOptionCtot mode="false" />
+	<disableTobtReqAfterAsrt mode="true" />
 	<PrivateMessage text="[CDM MSG] PLEASE, MONITOR https://vats.im/vdgs FOR CDM AND ATFCM UPDATES. [END OF CDM MSG]" />
 	<loading text="...." />
+	<nonCdmEarlyClearenceColor minutes="0" />
+	<AtfcmPrivateMessage
+		fls="[ATFCM MSG] OFF-BLOCK TIME EXPIRED - {CALLSIGN} ({EOBT} - {TOBT}). Please update your off-block time."
+        slot="[ATFCM MSG] SLOT ALLOCATION - {CALLSIGN} ({EOBT} - {TOBT}) CTOT:{CTOT} REGUL:{REGUL}. Please monitor for updates."
+	/>
+	<recalculateOnTobtUpdate mode="false" />
+	<runwayPressure minutes="-1" />
 </CDM>

@@ -1,0 +1,168 @@
+AFKTIMER - FREEWARE END-USER LICENSE AGREEMENT (EULA)
+=========================================================
+
+Copyright (c) 2026 Agamjeet Gulati. All rights reserved.
+Effective Date: December 11, 2026
+Applies To: AFKTimer v3.0.0 and subsequent releases accompanied by this Agreement
+
+IMPORTANT - READ CAREFULLY BEFORE DOWNLOADING, INSTALLING, OR USING THIS SOFTWARE.
+
+This Freeware End-User License Agreement ("Agreement") is a legally binding agreement between you, as an individual user ("You" or "User"), and Agamjeet Gulati ("Author"), governing your download, installation, and use of the AFKTimer EuroScope plugin.
+
+By downloading, extracting, installing, loading into EuroScope, copying, or otherwise using the Software, You confirm that You have read, understood, and agree to be bound by the terms of this Agreement. If You do not agree to these terms, do not download, install, or use the Software, and promptly delete all copies in your possession.
+
+-------------------------------------------------------------------------------
+1. DEFINITIONS
+-------------------------------------------------------------------------------
+
+1.1 "Author" means Agamjeet Gulati, the creator and sole copyright holder of AFKTimer.
+
+1.2 "Software" means the compiled AFKTimer plugin binary ("AFKTimer.dll"), its default configuration file ("AFKTimer.ini"), bundled original audio alert files ("chime.wav" and "urgent.wav"), accompanying documentation ("README.md"), this Agreement ("LICENSE"), and any updates, patches, or replacement releases distributed by the Author under this Agreement. "Software" does not include EuroScope, the EuroScope Plug-In SDK, TopSky, Microsoft Windows, or any other third-party software.
+
+1.3 "Official Source" means the official AFKTimer release page or another download channel expressly authorized in writing by the Author.
+
+1.4 "Non-Commercial Simulation Use" means personal, unpaid, recreational use in offline air traffic control simulation sessions or on non-commercial online flight simulation networks (such as VATSIM), including unpaid controller training and mentoring conducted on those networks.
+
+-------------------------------------------------------------------------------
+2. GRANT OF LICENSE (FREEWARE)
+-------------------------------------------------------------------------------
+
+2.1 Permitted Use. Subject to your strict compliance with this Agreement, the Author grants You a limited, personal, non-exclusive, non-transferable, non-sublicensable, revocable, royalty-free license to:
+    (a) download the Software from an Official Source; and
+    (b) install, load, and execute the Software within EuroScope on one or more computers that You own or personally control, strictly for Non-Commercial Simulation Use.
+
+2.2 Personal Configuration and Custom Audio. You may edit "AFKTimer.ini" and replace local copies of "chime.wav" and "urgent.wav" with your own audio files solely for your own personal use. Such local edits do not grant You any ownership interest in the Software or any right to redistribute the modified package.
+
+2.3 Backup Copies. You may retain a reasonable number of unmodified copies of the official release package strictly for personal archival and backup purposes, provided all copyright notices and this Agreement remain intact.
+
+2.4 Binary-Only License; No Source Code Rights. The Software is licensed strictly in compiled binary (object code) form. The underlying source code is proprietary and confidential to the Author and is not licensed or made available under any open-source license by this Agreement. Nothing in this Agreement entitles You to receive, access, inspect, or use the source code.
+
+-------------------------------------------------------------------------------
+3. LICENSE RESTRICTIONS
+-------------------------------------------------------------------------------
+
+Except as expressly permitted in Section 2 or authorized in advance in writing by the Author, You shall NOT, directly or indirectly:
+
+3.1 No Redistribution or Mirroring. Re-upload, host, mirror, publish, share, repackage, bundle, or otherwise redistribute the Software (in whole or in part, whether modified or unmodified) on any website, Discord server, forum, file-sharing service, cloud drive, or public repository. To share AFKTimer with others, provide a direct link to an Official Source.
+
+3.2 VATSIM vACC, ARTCC, and Division Sector Packages. Non-commercial VATSIM divisions, vACCs, ARTCCs, FIRs, and authorized training organizations are welcome to link directly to an Official Source. Bundling or packaging the unmodified Software directly inside a sector file package, automated updater, or profile installer is permitted ONLY with the Author's prior written consent, and must always keep this Agreement, all bundled notices, and the unmodified files intact.
+
+3.3 No Commercial Use or Monetization. Sell, resell, rent, lease, lend, sublicense, paywall, place behind paid memberships or monetized ad-shortener links, require donations to access, bundle with any paid product or service, or use the Software for any commercial purpose or paid aviation/simulation training.
+
+3.4 No Modification or Derivative Works. Modify, patch, hex-edit, translate, adapt, merge, or create derivative works based on "AFKTimer.dll" or any other portion of the Software, except for personal editing of "AFKTimer.ini" and local audio file replacement under Section 2.2.
+
+3.5 No Reverse Engineering. Decompile, disassemble, reverse engineer, decrypt, or otherwise attempt to derive the source code, architecture, algorithms, or non-public structure of "AFKTimer.dll", except strictly to the extent such restriction is prohibited by mandatory applicable law.
+
+3.6 No Removal of Notices or Misrepresentation. Remove, alter, obscure, or falsify any copyright notice, trademark, author credit, version identifier, or copy of this Agreement included in the Software or its user interface. You may not represent the Software as your own work, distribute modified builds under the "AFKTimer" name, or imply endorsement or affiliation with the Author.
+
+3.7 Responsible and Lawful Use. Use the Software in violation of any applicable law or regulation, or in violation of the VATSIM User Agreement, Code of Conduct, Code of Regulations, or Supervisor Policies. You remain solely responsible for reviewing and verifying any radio-check message or ".wallop" report copied by the Software before transmitting it on frequency or to a supervisor.
+
+-------------------------------------------------------------------------------
+4. OWNERSHIP, INTELLECTUAL PROPERTY, AND FEEDBACK
+-------------------------------------------------------------------------------
+
+4.1 Reservation of Rights. The Software is licensed, not sold. All right, title, and interest in and to the Software - including all copyrights, trade secrets, UI layouts, code, compiled binaries, documentation, and other intellectual property rights worldwide - remain the exclusive property of the Author. All rights not expressly granted to You under this Agreement are strictly reserved by the Author.
+
+4.2 Name and Branding. "AFKTimer" and associated release identifiers belong to the Author. This Agreement does not grant You any license or right to use the Author's name or the "AFKTimer" name in advertising, promotions, forks, derivative software, or endorsements without prior written consent, except for truthful, nominative reference when linking to an Official Source.
+
+4.3 Voluntary Feedback. If You voluntarily submit bug reports, crash logs, feature suggestions, phrasing improvements, or other feedback regarding the Software ("Feedback"), You grant the Author a perpetual, irrevocable, worldwide, royalty-free, transferable license to use, modify, implement, and distribute that Feedback in future versions of the Software without any obligation, credit requirement, or compensation to You.
+
+-------------------------------------------------------------------------------
+5. THIRD-PARTY SOFTWARE, ASSETS, AND NON-AFFILIATION
+-------------------------------------------------------------------------------
+
+5.1 Non-Affiliation. AFKTimer is an independent community project developed solely by the Author. It is NOT affiliated with, endorsed by, sponsored by, maintained by, or officially connected to:
+    - VATSIM (Virtual Air Traffic Simulation Network);
+    - EuroScope (developed by Gergely Csernák);
+    - TopSky; or
+    - Microsoft Corporation / Microsoft Windows.
+All third-party product names, logos, and trademarks are the property of their respective owners and are referenced strictly for identification and compatibility purposes.
+
+5.2 Third-Party Licenses. Your use of EuroScope, TopSky, sector packages, and VATSIM is governed exclusively by their respective license agreements, terms of service, and policies. The Author is not responsible for the operation, licensing, updates, or availability of any third-party software.
+
+5.3 Audio Assets. The default "chime.wav" and "urgent.wav" files distributed in the official release are original synthesized audio alerts provided as part of the Software under this Agreement. You are solely responsible for ensuring You hold the necessary rights to any third-party ".wav" files You substitute locally under Section 2.2.
+
+-------------------------------------------------------------------------------
+6. SIMULATION-ONLY NOTICE (NOT FOR REAL-WORLD AVIATION)
+-------------------------------------------------------------------------------
+
+THE SOFTWARE IS PROVIDED EXCLUSIVELY FOR RECREATIONAL FLIGHT SIMULATION. IT IS NOT CERTIFIED, APPROVED, TESTED, OR INTENDED FOR REAL-WORLD AVIATION, REAL-WORLD AIR TRAFFIC CONTROL, AIRCRAFT NAVIGATION, DISPATCH, SAFETY-OF-LIFE, OR ANY MISSION-CRITICAL APPLICATION.
+
+ALL COUNTDOWN TIMERS, PROJECTED RETURN-POINT RADAR VECTORS, REMAINING TRACK MILES ("NM"), AND PILOT-RETURN ACTIVITY INDICATORS ("BACK?") ARE NON-AUTHORITATIVE APPROXIMATIONS BASED ON SIMULATED TELEMETRY (ASSUMING CONSTANT GROUND TRACK AND GROUNDSPEED WITHOUT MODELING WIND, ROUTE TURNS, OR SPEED CHANGES) AND MUST NEVER BE RELIED UPON FOR REAL-WORLD SEPARATION OR OPERATIONAL DECISIONS.
+
+-------------------------------------------------------------------------------
+7. PRIVACY, LOCAL OPERATION, AND CLIPBOARD ACCESS
+-------------------------------------------------------------------------------
+
+AFKTimer operates entirely locally inside EuroScope on your computer. The Software:
+    - reads simulated radar and flight-plan data solely from EuroScope's local plugin interface while loaded;
+    - reads local settings and alert sounds from its installation folder and stores interface preferences (such as panel position, collapse/hide state, map vector toggle, and mute state) inside your local EuroScope ASR configuration file;
+    - writes formatted radio-check or ".wallop" text to the Windows clipboard only when You explicitly trigger a copy button or context-menu action; and
+    - does NOT collect personal data, make outbound internet connections, display ads, or transmit analytics or telemetry to the Author or any third party.
+
+-------------------------------------------------------------------------------
+8. NO OBLIGATION OF SUPPORT OR UPDATES
+-------------------------------------------------------------------------------
+
+8.1 Voluntary Maintenance. The Software is provided free of charge on a voluntary basis. The Author has no obligation to provide technical support, installation assistance, troubleshooting, bug fixes, updates, enhancements, or compatibility with future versions of EuroScope, TopSky, or Microsoft Windows.
+
+8.2 Changes and Discontinuation. The Author reserves the right to modify, replace, suspend, or permanently discontinue distribution of the Software or any release at any time without prior notice or liability.
+
+-------------------------------------------------------------------------------
+9. DISCLAIMER OF WARRANTIES
+-------------------------------------------------------------------------------
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS", "AS AVAILABLE", AND "WITH ALL FAULTS", WITHOUT WARRANTY OR CONDITION OF ANY KIND. THE AUTHOR EXPRESSLY DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING WITHOUT LIMITATION ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, QUIET ENJOYMENT, ACCURACY, RELIABILITY, SYSTEM INTEGRATION, AND NON-INFRINGEMENT.
+
+THE AUTHOR DOES NOT WARRANT THAT: (A) THE SOFTWARE WILL MEET YOUR REQUIREMENTS; (B) THE SOFTWARE WILL OPERATE UNINTERRUPTED, TIMELY, SECURELY, OR ERROR-FREE; (C) TIMERS, ALERTS, AUDIO CHIMES, RADAR VECTORS, MILEAGE CALCULATIONS, OR ACTIVITY INDICATORS WILL BE ACCURATE OR DELIVERED WITHOUT DELAY; (D) THE SOFTWARE WILL BE COMPATIBLE WITH EVERY EUROSCOPE/TOPSKY CONFIGURATION OR SECTOR FILE; OR (E) DEFECTS WILL BE CORRECTED. YOU DOWNLOAD, INSTALL, AND USE THE SOFTWARE ENTIRELY AT YOUR OWN RISK.
+
+-------------------------------------------------------------------------------
+10. LIMITATION OF LIABILITY
+-------------------------------------------------------------------------------
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE AUTHOR BE LIABLE TO YOU OR ANY THIRD PARTY FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES WHATSOEVER - INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOSS OF DATA, CORRUPTED OR LOST PROFILES OR ASR FILES, EUROSCOPE CRASHES, INTERRUPTED SIMULATION SESSIONS, MISSED TIMERS OR ALERTS, INACCURATE ".WALLOP" OR RADIO-CHECK MESSAGES, NETWORK SUSPENSIONS OR DISCIPLINARY ACTIONS, LOSS OF GOODWILL, OR COMPUTER/SYSTEM FAILURE - ARISING OUT OF OR RELATED TO THIS AGREEMENT OR YOUR USE OR INABILITY TO USE THE SOFTWARE, WHETHER BASED ON CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, OR ANY OTHER LEGAL THEORY, EVEN IF THE AUTHOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, BECAUSE THE SOFTWARE IS PROVIDED FREE OF CHARGE, THE AUTHOR'S TOTAL AGGREGATE LIABILITY FOR ANY AND ALL CLAIMS ARISING OUT OF OR RELATING TO THIS AGREEMENT OR THE SOFTWARE SHALL NOT EXCEED ZERO (INR 0 / USD 0), OR THE MINIMUM AMOUNT REQUIRED BY LAW IF ZERO IS NOT ENFORCEABLE.
+
+NOTHING IN THIS AGREEMENT EXCLUDES OR LIMITS ANY LIABILITY THAT CANNOT LAWFULLY BE EXCLUDED OR LIMITED UNDER APPLICABLE LAW (SUCH AS LIABILITY FOR FRAUD OR WILLFUL MISCONDUCT).
+
+-------------------------------------------------------------------------------
+11. TERM AND TERMINATION
+-------------------------------------------------------------------------------
+
+11.1 Term. This Agreement takes effect when You first download, install, or use the Software and continues until terminated.
+
+11.2 Termination by You. You may terminate this Agreement at any time by unloading "AFKTimer.dll" from EuroScope and permanently deleting all copies of the Software (and backups) in your possession or control.
+
+11.3 Termination by the Author / Breach. Your rights under this Agreement terminate automatically and immediately, without prior notice, if You fail to comply with any material term or restriction of this Agreement. The Author may also revoke this license for unauthorized redistribution or abusive use.
+
+11.4 Effect of Termination. Upon termination for any reason, You must immediately cease all use of the Software and permanently destroy all copies in your possession or control.
+
+11.5 Survival. Sections 1, 2.4, 3 (as applicable to surviving obligations), 4, 5, 6, 9, 10, 11.4, 11.5, 12, and 13 shall survive any termination of this Agreement.
+
+-------------------------------------------------------------------------------
+12. GENERAL PROVISIONS
+-------------------------------------------------------------------------------
+
+12.1 Amendments. The Author may update this Agreement for future releases of the Software. The version of this Agreement bundled with a given release governs your use of that release. Earlier versions previously released under a different license remain governed by the license bundled with those specific earlier versions.
+
+12.2 Severability. If any provision of this Agreement is held by a court of competent jurisdiction to be invalid, illegal, or unenforceable, that provision shall be modified or enforced to the maximum extent permissible to reflect the Author's original intent, and the remaining provisions shall continue in full force and effect.
+
+12.3 No Waiver. No failure or delay by the Author in exercising any right, power, or remedy under this Agreement shall operate as a waiver of that right, power, or remedy.
+
+12.4 Assignment. You may not assign, delegate, or transfer this Agreement or any rights granted hereunder without the Author's prior written consent, and any attempted assignment without consent is void. The Author may freely assign or transfer this Agreement and copyright in the Software in whole or in part.
+
+12.5 Entire Agreement. This Agreement constitutes the entire agreement between You and the Author with respect to the Software covered by this release and supersedes all prior or contemporaneous oral or written understandings, discussions, or representations regarding its licensing.
+
+12.6 Governing Law and Jurisdiction. This Agreement shall be governed by and construed in accordance with the laws of India, without regard to its conflict-of-law principles. Subject to any mandatory consumer protection laws in your jurisdiction that cannot be waived by agreement, any dispute arising out of or relating to this Agreement or the Software shall be subject to the exclusive jurisdiction of the competent courts in India.
+
+-------------------------------------------------------------------------------
+13. PERMISSIONS AND CONTACT
+-------------------------------------------------------------------------------
+
+For written permission requests (such as bundling the unmodified Software inside a non-commercial VATSIM vACC, ARTCC, or division sector package), reporting unauthorized redistribution, or other licensing inquiries, please contact the Author through the official AFKTimer release page or repository.
+
+=========================================================
+END OF FREEWARE END-USER LICENSE AGREEMENT
+Copyright (c) 2026 Agamjeet Gulati. All rights reserved.
+=========================================================

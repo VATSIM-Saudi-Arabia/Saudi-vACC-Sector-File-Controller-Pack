@@ -63,6 +63,9 @@ Plugins	Plugin13	\OEJD\Plugins\P21Euroscope.dll
 Plugins	Plugin13Display0	Standard ES radar screen
 Plugins	Plugin14	\OEJD\Plugins\SModePlugin.dll
 Plugins	Plugin14Display0	Standard ES radar screen
+Plugins	Plugin15	\OEJD\Plugins\AFKTimer\AFKTimer.dll
+Plugins	Plugin15Display0	Ground Radar display
+Plugins	Plugin15Display1	Standard ES radar screen
 Sounds	Sound0	\OEJD\Sounds\handoff_request.wav
 Sounds	Sound1	\OEJD\Sounds\handoff_accept.wav
 Sounds	Sound2	\OEJD\Sounds\conflict_alert.wav

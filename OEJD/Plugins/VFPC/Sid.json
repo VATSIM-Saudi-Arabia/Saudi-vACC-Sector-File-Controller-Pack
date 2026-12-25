@@ -2,7 +2,7 @@
 {
 	"icao":"OEJN",
 	"sids":{
-		"EGREP": [
+		"LUDED": [
 				{
                "direction": "ODD",
                "destinations": [
@@ -64,7 +64,7 @@
 				]  
 				}
 			],		
-		"RIBAM": [
+		"MIXIP": [
 				{
                "direction": "ODD",
                "destinations": [		
@@ -127,7 +127,7 @@
 				]  
 					}
 				],
-		"DATAP": [
+		"SIMLA": [
 			{
 				"direction": "ODD",
 				"destinations": [		

@@ -431,9 +431,10 @@
 				],
 		"SISUD": [
 				{
-               "direction": "ODD",
+               "direction": "EVEN",
                "destinations": [		
-				 "HAAB"
+				 "HAAB",
+				 "OEJN"
 				],
 				"airways": [
                   "B544"
@@ -464,8 +465,7 @@
 					"DABC",
 					"DABB",
 					"DAAG",
-					"DAOO",
-					"OEJN"
+					"DAOO"
 					],
 				"airways": [
 					"Z712",
